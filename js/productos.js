@@ -3499,8 +3499,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 70000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/318.jpg",
+  "fotos": [
+   "assets/productos/318.jpg",
+   "assets/productos/318-2.jpg"
+  ]
  },
  {
   "id": 319,
@@ -3510,8 +3513,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 62000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/319.jpg",
+  "fotos": [
+   "assets/productos/319.jpg",
+   "assets/productos/319-2.jpg"
+  ]
  },
  {
   "id": 320,
@@ -3521,8 +3527,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 62000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/320.jpg",
+  "fotos": [
+   "assets/productos/320.jpg",
+   "assets/productos/320-2.jpg"
+  ]
  },
  {
   "id": 321,
@@ -3532,8 +3541,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 98000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/321.jpg",
+  "fotos": [
+   "assets/productos/321.jpg",
+   "assets/productos/321-2.jpg"
+  ]
  },
  {
   "id": 322,
@@ -3543,8 +3555,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 50000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/322.jpg",
+  "fotos": [
+   "assets/productos/322.jpg",
+   "assets/productos/322-2.jpg"
+  ]
  },
  {
   "id": 323,
@@ -3554,8 +3569,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 55000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/323.jpg",
+  "fotos": [
+   "assets/productos/323.jpg",
+   "assets/productos/323-2.jpg"
+  ]
  },
  {
   "id": 324,
@@ -3565,8 +3583,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 55000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/324.jpg",
+  "fotos": [
+   "assets/productos/324.jpg",
+   "assets/productos/324-2.jpg"
+  ]
  },
  {
   "id": 325,
@@ -3576,8 +3597,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 50000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/325.jpg",
+  "fotos": [
+   "assets/productos/325.jpg",
+   "assets/productos/325-2.jpg"
+  ]
  },
  {
   "id": 267,
@@ -3629,8 +3653,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 75000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/270.jpg",
+  "fotos": [
+   "assets/productos/270.jpg",
+   "assets/productos/270-2.jpg"
+  ]
  },
  {
   "id": 271,
@@ -3709,8 +3736,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 80000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/276.jpg",
+  "fotos": [
+   "assets/productos/276.jpg",
+   "assets/productos/276-2.jpg"
+  ]
  },
  {
   "id": 277,
@@ -3734,8 +3764,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": null,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/278.jpg",
+  "fotos": [
+   "assets/productos/278.jpg",
+   "assets/productos/278-2.jpg"
+  ]
  },
  {
   "id": 279,
@@ -3963,8 +3996,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 55,
   "precio": 100000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/295.jpg",
+  "fotos": [
+   "assets/productos/295.jpg",
+   "assets/productos/295-2.jpg"
+  ]
  },
  {
   "id": 296,
@@ -4000,8 +4036,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 60000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/298.jpg",
+  "fotos": [
+   "assets/productos/298.jpg",
+   "assets/productos/298-2.jpg"
+  ]
  },
  {
   "id": 299,
@@ -4108,8 +4147,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 200,
   "precio": 95000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/326.jpg",
+  "fotos": [
+   "assets/productos/326.jpg",
+   "assets/productos/326-2.jpg"
+  ]
  },
  {
   "id": 327,
@@ -4119,8 +4161,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 105,
   "precio": 65000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/327.jpg",
+  "fotos": [
+   "assets/productos/327.jpg",
+   "assets/productos/327-2.jpg"
+  ]
  },
  {
   "id": 328,
@@ -4130,8 +4175,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 55,
   "precio": 110000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/328.jpg",
+  "fotos": [
+   "assets/productos/328.jpg",
+   "assets/productos/328-2.jpg"
+  ]
  },
  {
   "id": 329,
@@ -4141,8 +4189,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 105,
   "precio": 115000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/329.jpg",
+  "fotos": [
+   "assets/productos/329.jpg",
+   "assets/productos/329-2.jpg"
+  ]
  },
  {
   "id": 330,
@@ -4152,8 +4203,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 50000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/330.jpg",
+  "fotos": [
+   "assets/productos/330.jpg"
+  ]
  },
  {
   "id": 306,
@@ -4274,8 +4327,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 65000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/331.jpg",
+  "fotos": [
+   "assets/productos/331.jpg",
+   "assets/productos/331-2.jpg"
+  ]
  },
  {
   "id": 332,
@@ -4285,8 +4341,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 70000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/332.jpg",
+  "fotos": [
+   "assets/productos/332.jpg",
+   "assets/productos/332-2.jpg"
+  ]
  },
  {
   "id": 333,
@@ -4296,8 +4355,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 80000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/333.jpg",
+  "fotos": [
+   "assets/productos/333.jpg",
+   "assets/productos/333-2.jpg"
+  ]
  },
  {
   "id": 334,
@@ -4307,8 +4369,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 70000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/334.jpg",
+  "fotos": [
+   "assets/productos/334.jpg"
+  ]
  },
  {
   "id": 314,
@@ -4332,8 +4396,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 95000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/315.jpg",
+  "fotos": [
+   "assets/productos/315.jpg",
+   "assets/productos/315-2.jpg"
+  ]
  },
  {
   "id": 316,
@@ -4343,8 +4410,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 130000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/316.jpg",
+  "fotos": [
+   "assets/productos/316.jpg",
+   "assets/productos/316-2.jpg"
+  ]
  },
  {
   "id": 317,
@@ -4368,8 +4438,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 120000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/335.jpg",
+  "fotos": [
+   "assets/productos/335.jpg"
+  ]
  },
  {
   "id": 336,
@@ -4379,8 +4451,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 120,
   "precio": 98000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/336.jpg",
+  "fotos": [
+   "assets/productos/336.jpg"
+  ]
  },
  {
   "id": 337,
@@ -4390,8 +4464,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 98000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/337.jpg",
+  "fotos": [
+   "assets/productos/337.jpg",
+   "assets/productos/337-2.jpg"
+  ]
  },
  {
   "id": 338,
@@ -4401,8 +4478,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 125000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/338.jpg",
+  "fotos": [
+   "assets/productos/338.jpg"
+  ]
  },
  {
   "id": 339,
@@ -4412,8 +4491,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 85000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/339.jpg",
+  "fotos": [
+   "assets/productos/339.jpg",
+   "assets/productos/339-2.jpg"
+  ]
  },
  {
   "id": 340,
@@ -4423,8 +4505,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 90000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/340.jpg",
+  "fotos": [
+   "assets/productos/340.jpg",
+   "assets/productos/340-2.jpg"
+  ]
  },
  {
   "id": 341,
@@ -4434,8 +4519,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 120000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/341.jpg",
+  "fotos": [
+   "assets/productos/341.jpg"
+  ]
  },
  {
   "id": 342,
@@ -4445,8 +4532,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 85000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/342.jpg",
+  "fotos": [
+   "assets/productos/342.jpg"
+  ]
  },
  {
   "id": 343,
@@ -4456,8 +4545,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 90000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/343.jpg",
+  "fotos": [
+   "assets/productos/343.jpg",
+   "assets/productos/343-2.jpg"
+  ]
  },
  {
   "id": 344,
@@ -4467,8 +4559,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 85000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/344.jpg",
+  "fotos": [
+   "assets/productos/344.jpg",
+   "assets/productos/344-2.jpg"
+  ]
  },
  {
   "id": 345,
@@ -4478,8 +4573,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 90000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/345.jpg",
+  "fotos": [
+   "assets/productos/345.jpg"
+  ]
  },
  {
   "id": 346,
@@ -4489,8 +4586,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 68000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/346.jpg",
+  "fotos": [
+   "assets/productos/346.jpg",
+   "assets/productos/346-2.jpg"
+  ]
  },
  {
   "id": 347,
@@ -4500,8 +4600,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 55000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/347.jpg",
+  "fotos": [
+   "assets/productos/347.jpg",
+   "assets/productos/347-2.jpg"
+  ]
  },
  {
   "id": 348,
@@ -4511,8 +4614,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 55000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/348.jpg",
+  "fotos": [
+   "assets/productos/348.jpg"
+  ]
  },
  {
   "id": 349,
@@ -4522,8 +4627,11 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 60000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/349.jpg",
+  "fotos": [
+   "assets/productos/349.jpg",
+   "assets/productos/349-2.jpg"
+  ]
  },
  {
   "id": 350,
@@ -4533,7 +4641,10 @@ window.BENZA_PRODUCTOS = [
   "ml": 100,
   "precio": 50000,
   "linea": "arabe",
-  "foto": null,
-  "fotos": []
+  "foto": "assets/productos/350.jpg",
+  "fotos": [
+   "assets/productos/350.jpg",
+   "assets/productos/350-2.jpg"
+  ]
  }
 ];
